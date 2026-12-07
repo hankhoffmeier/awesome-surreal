@@ -1,6 +1,6 @@
 title: Beekeeper Studio
 url: https://www.beekeeperstudio.io/db/surrealdb-client/
-description: Cross-platform desktop database client with a SurrealQL editor and table browsing and editing, whose SurrealDB support is in alpha and part of its paid tiers.
+description: Cross-platform desktop database client with a SurrealQL editor and table browsing and editing, whose SurrealDB support is part of its paid tiers.
 section: management-interfaces
 author:
   name: Hank Hoffmeier
